@@ -32,38 +32,38 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-15 by Bank of the Lao PDR — 28 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-16 by Bank of the Lao PDR — 28 rates. Updated 2026-12-16.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | LAK | buy | 14385 |
-| AUD | LAK | sell | 14673 |
-| CAD | LAK | buy | 15458 |
-| CAD | LAK | sell | 15767 |
-| CHF | LAK | buy | 25727 |
-| CHF | LAK | sell | 26241 |
-| CNY | LAK | buy | 3346 |
-| CNY | LAK | sell | 3372 |
-| EUR | LAK | buy | 24260 |
-| EUR | LAK | sell | 24505 |
-| GBP | LAK | buy | 28725 |
-| GBP | LAK | sell | 29299 |
+| AUD | LAK | buy | 14320 |
+| AUD | LAK | sell | 14607 |
+| CAD | LAK | buy | 15449 |
+| CAD | LAK | sell | 15757 |
+| CHF | LAK | buy | 25676 |
+| CHF | LAK | sell | 26189 |
+| CNY | LAK | buy | 3342 |
+| CNY | LAK | sell | 3367 |
+| EUR | LAK | buy | 24280 |
+| EUR | LAK | sell | 24525 |
+| GBP | LAK | buy | 28689 |
+| GBP | LAK | sell | 29262 |
 | HKD | LAK | buy | 2815 |
-| HKD | LAK | sell | 2873 |
-| JPY | LAK | buy | 140.51 |
-| JPY | LAK | sell | 143.31 |
-| KRW | LAK | buy | 16.43 |
-| KRW | LAK | sell | 16.74 |
-| MYR | LAK | buy | 5284 |
-| MYR | LAK | sell | 5390 |
-| SGD | LAK | buy | 16983 |
-| SGD | LAK | sell | 17321 |
-| THB | LAK | buy | 667.5 |
-| THB | LAK | sell | 677.4 |
-| USD | LAK | buy | 22515 |
-| USD | LAK | sell | 22738 |
-| VND | LAK | buy | 0.8476 |
-| VND | LAK | sell | 0.8646 |
+| HKD | LAK | sell | 2872 |
+| JPY | LAK | buy | 140.55 |
+| JPY | LAK | sell | 143.36 |
+| KRW | LAK | buy | 16.18 |
+| KRW | LAK | sell | 16.48 |
+| MYR | LAK | buy | 5286 |
+| MYR | LAK | sell | 5392 |
+| SGD | LAK | buy | 16967 |
+| SGD | LAK | sell | 17305 |
+| THB | LAK | buy | 668.5 |
+| THB | LAK | sell | 678.4 |
+| USD | LAK | buy | 22504 |
+| USD | LAK | sell | 22727 |
+| VND | LAK | buy | 0.8469 |
+| VND | LAK | sell | 0.8639 |
 
 </details>
 
