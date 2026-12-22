@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Bank of the Lao PDR — 28 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-21 by Bank of the Lao PDR — 28 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -61,7 +61,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 | THB | LAK | buy | 666.5 |
 | THB | LAK | sell | 676.6 |
 | USD | LAK | buy | 22533 |
-| USD | LAK | sell | 22727 |
+| USD | LAK | sell | 22756 |
 | VND | LAK | buy | 0.8469 |
 | VND | LAK | sell | 0.8639 |
 
