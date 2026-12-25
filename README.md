@@ -32,38 +32,38 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Bank of the Lao PDR — 28 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-25 by Bank of the Lao PDR — 28 rates. Updated 2026-12-25.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | LAK | buy | 14516 |
-| AUD | LAK | sell | 14806 |
-| CAD | LAK | buy | 15537 |
-| CAD | LAK | sell | 15848 |
-| CHF | LAK | buy | 25798 |
-| CHF | LAK | sell | 26314 |
-| CNY | LAK | buy | 3344 |
-| CNY | LAK | sell | 3369 |
-| EUR | LAK | buy | 24127 |
-| EUR | LAK | sell | 24371 |
-| GBP | LAK | buy | 28553 |
-| GBP | LAK | sell | 29124 |
-| HKD | LAK | buy | 2816 |
-| HKD | LAK | sell | 2874 |
-| JPY | LAK | buy | 140.6 |
-| JPY | LAK | sell | 143.41 |
-| KRW | LAK | buy | 16.38 |
-| KRW | LAK | sell | 16.69 |
-| MYR | LAK | buy | 5321 |
-| MYR | LAK | sell | 5427 |
-| SGD | LAK | buy | 16983 |
-| SGD | LAK | sell | 17320 |
-| THB | LAK | buy | 666.5 |
-| THB | LAK | sell | 676.6 |
-| USD | LAK | buy | 22528 |
-| USD | LAK | sell | 22751 |
-| VND | LAK | buy | 0.8474 |
-| VND | LAK | sell | 0.8643 |
+| AUD | LAK | buy | 14530 |
+| AUD | LAK | sell | 14821 |
+| CAD | LAK | buy | 15549 |
+| CAD | LAK | sell | 15860 |
+| CHF | LAK | buy | 25837 |
+| CHF | LAK | sell | 26353 |
+| CNY | LAK | buy | 3354 |
+| CNY | LAK | sell | 3380 |
+| EUR | LAK | buy | 24162 |
+| EUR | LAK | sell | 24406 |
+| GBP | LAK | buy | 28584 |
+| GBP | LAK | sell | 29156 |
+| HKD | LAK | buy | 2814 |
+| HKD | LAK | sell | 2872 |
+| JPY | LAK | buy | 140.45 |
+| JPY | LAK | sell | 143.26 |
+| KRW | LAK | buy | 16.4 |
+| KRW | LAK | sell | 16.71 |
+| MYR | LAK | buy | 5311 |
+| MYR | LAK | sell | 5417 |
+| SGD | LAK | buy | 16995 |
+| SGD | LAK | sell | 17333 |
+| THB | LAK | buy | 667.5 |
+| THB | LAK | sell | 677.6 |
+| USD | LAK | buy | 22512 |
+| USD | LAK | sell | 22735 |
+| VND | LAK | buy | 0.849 |
+| VND | LAK | sell | 0.866 |
 
 </details>
 
