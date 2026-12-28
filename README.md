@@ -32,38 +32,38 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-25 by Bank of the Lao PDR — 28 rates. Updated 2026-12-25.</summary>
+<summary>Table as text: published 2026-12-28 by Bank of the Lao PDR — 28 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | LAK | buy | 14530 |
-| AUD | LAK | sell | 14821 |
-| CAD | LAK | buy | 15549 |
-| CAD | LAK | sell | 15860 |
-| CHF | LAK | buy | 25837 |
-| CHF | LAK | sell | 26353 |
+| AUD | LAK | buy | 14503 |
+| AUD | LAK | sell | 14793 |
+| CAD | LAK | buy | 15546 |
+| CAD | LAK | sell | 15857 |
+| CHF | LAK | buy | 25857 |
+| CHF | LAK | sell | 26374 |
 | CNY | LAK | buy | 3354 |
-| CNY | LAK | sell | 3380 |
-| EUR | LAK | buy | 24162 |
-| EUR | LAK | sell | 24406 |
-| GBP | LAK | buy | 28584 |
-| GBP | LAK | sell | 29156 |
-| HKD | LAK | buy | 2814 |
+| CNY | LAK | sell | 3379 |
+| EUR | LAK | buy | 24166 |
+| EUR | LAK | sell | 24410 |
+| GBP | LAK | buy | 28589 |
+| GBP | LAK | sell | 29161 |
+| HKD | LAK | buy | 2815 |
 | HKD | LAK | sell | 2872 |
-| JPY | LAK | buy | 140.45 |
-| JPY | LAK | sell | 143.26 |
-| KRW | LAK | buy | 16.4 |
-| KRW | LAK | sell | 16.71 |
-| MYR | LAK | buy | 5311 |
-| MYR | LAK | sell | 5417 |
-| SGD | LAK | buy | 16995 |
-| SGD | LAK | sell | 17333 |
+| JPY | LAK | buy | 140.34 |
+| JPY | LAK | sell | 143.15 |
+| KRW | LAK | buy | 16.34 |
+| KRW | LAK | sell | 16.65 |
+| MYR | LAK | buy | 5314 |
+| MYR | LAK | sell | 5420 |
+| SGD | LAK | buy | 16979 |
+| SGD | LAK | sell | 17316 |
 | THB | LAK | buy | 667.5 |
 | THB | LAK | sell | 677.6 |
-| USD | LAK | buy | 22512 |
-| USD | LAK | sell | 22735 |
-| VND | LAK | buy | 0.849 |
-| VND | LAK | sell | 0.866 |
+| USD | LAK | buy | 22514 |
+| USD | LAK | sell | 22737 |
+| VND | LAK | buy | 0.8524 |
+| VND | LAK | sell | 0.8694 |
 
 </details>
 
